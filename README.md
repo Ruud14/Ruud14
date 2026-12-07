@@ -1,10 +1,9 @@
 
 ## Ruud Brouwers - [Ruud14][github] 👋
-- 🌱 23 years old, from the Netherlands.
+- 🌱 24 years old, from the Netherlands.
 - 💻 Currently working on [Rekwest.app](https://rekwest.app).
-- 💬 Ask me anything [here][issues] or via e-mail.
 
-<h3>📃 Some of my side projects</h3>
+<h3>📃 Some side projects</h3>
 <table>
   <thead align="center">
     <tr border: none;>
@@ -55,17 +54,17 @@
 #### (Most (left) to least (right) experience)
 <table>
   <tr>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Dart_programming_language_logo_icon.svg/2048px-Dart_programming_language_logo_icon.svg.png" width="48" height="48" alt="Dart" />
-      </a>
-      <br>Dart
-    </td>
-    <td align="center" width="96">
+	<td align="center" width="96">
       <a href="#macropower-tech">
         <img src="https://github.com/abranhe/programming-languages-logos/blob/master/src/python/python_128x128.png?raw=true" width="48" height="48" alt="Python" />
       </a>
       <br>Python
+    </td>
+    <td align="center" width="96">
+      <a href="#macropower-tech">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="48" height="48" alt="Dart" />
+      </a>
+      <br>Dart
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
@@ -87,14 +86,16 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1822px-ISO_C%2B%2B_Logo.svg.png" width="48" height="48" alt="C++" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" />
       </a>
       <br>C++
-          <td align="center" width="96">
+	</td>
+    <td align="center" width="96">
       <a href="#macropower-tech">
         <img src="https://icons.iconarchive.com/icons/chrisbanks2/cold-fusion-hd/128/cpu-ARM-icon.png" width="48" height="48" alt="Assembly" />
       </a>
       <br>Assembly
+	</td>
   </tr>
   
 </table>
@@ -111,15 +112,15 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://monkedo-static.s3.eu-central-1.amazonaws.com/component-icons/supabase.png" width="48" height="48" alt="Android" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" />
       </a>
-      <br>Supabase
+      <br>PostgreSQL
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/1200px-Postgresql_elephant.svg.png" width="48" height="48" alt="PostgreSQL" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="48" height="48" alt="Supabase" />
       </a>
-      <br>PostgreSQL
+      <br>Supabase
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech" >
@@ -147,7 +148,7 @@
     </td>
      <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Sat_reduced_to_Clique_from_Sipser.svg/300px-Sat_reduced_to_Clique_from_Sipser.svg.png" width="48" height="48" alt="SAT/SMT" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Sat_reduced_to_Clique_from_Sipser.svg" width="48" height="48" alt="SAT/SMT" />
       </a>
       <br>SAT/SMT
     </td>
